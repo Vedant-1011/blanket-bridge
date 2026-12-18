@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#2c1a31">
+  <meta name="description" content="MissionWarmth connects winter donations with people who need a warmer night.">
+  <title>MissionWarmth — A little warmth goes a long way</title>
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="MissionWarmth home">
+      <span class="brand-mark" aria-hidden="true">MW</span>
+      <span>Mission<span>Warmth</span></span>
+    </a>
+    <nav class="site-nav" aria-label="Main navigation">
+      <a href="#mission">Our mission</a>
+      <a href="#how-it-works">How it works</a>
+      <a href="#get-involved">Get involved</a>
+      <a class="nav-cta" href="#donation-form">Donate warmth <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
+
+  <main id="home">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-shade"></div>
+      <div class="hero-content">
+        <p class="eyebrow"><span></span> Small acts. Warmer nights.</p>
+        <h1 id="hero-title">A little warmth<br>goes a <em>long way.</em></h1>
+        <p class="hero-copy">When the temperature drops, a blanket can mean everything. Help us get warm essentials to neighbors who need them most.</p>
+        <div class="hero-actions">
+          <a class="button button-gold" href="#donation-form">Give warmth <span aria-hidden="true">→</span></a>
+          <a class="text-link" href="#mission">Discover our mission <span aria-hidden="true">↓</span></a>
+        </div>
+        <div class="hero-note"><span class="note-icon" aria-hidden="true">✳</span> Every donation reaches someone nearby.</div>
+      </div>
+      <div class="hero-caption">Together, we make the cold feel a little less cold.</div>
+    </section>
+
+    <section class="mission-section" id="mission">
+      <div class="section-kicker">THE HEART OF MISSIONWARMTH</div>
+      <div class="mission-grid">
+        <div>
+          <h2>Warmth is more than a blanket.<br><em>It’s knowing someone cares.</em></h2>
+        </div>
+        <div class="mission-copy">
+          <p>Every winter, families and people experiencing homelessness face nights without enough warmth. MissionWarmth brings donors, local shelters, and volunteers together to turn spare essentials into comfort—right in our community.</p>
+          <a class="underlined-link" href="#how-it-works">See how we bring warmth closer <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+      <div class="impact-row" aria-label="Our approach">
+        <div><span class="impact-number">01</span><strong>Give what you can</strong><span>Blankets and winter clothes make a difference.</span></div>
+        <div><span class="impact-number">02</span><strong>Reach the right people</strong><span>Local shelters share what is needed most.</span></div>
+        <div><span class="impact-number">03</span><strong>Deliver with care</strong><span>Volunteers help get donations where they belong.</span></div>
+      </div>
+    </section>
+
+    <section class="campaign-section" id="how-it-works">
+      <div class="campaign-image" role="img" aria-label="A quiet winter landscape beneath a soft snowfall"></div>
+      <div class="campaign-card">
+        <p class="section-kicker">THIS WINTER, BE SOMEONE’S WARMTH</p>
+        <h2>One thoughtful gift.<br><em>One safer night.</em></h2>
+        <p>A clean blanket, a warm sweater, or a few minutes spent volunteering can make a real difference. Choose how you’d like to help and we’ll connect you with local needs.</p>
+        <a class="button button-plum" href="#get-involved">Find your way to help <span aria-hidden="true">→</span></a>
+      </div>
+    </section>
+
+    <section class="get-involved" id="get-involved">
+      <div class="involved-heading">
+        <div>
+          <p class="section-kicker">WARMTH STARTS WITH YOU</p>
+          <h2>Come as you are.<br><em>Help in your own way.</em></h2>
+        </div>
+        <p>Whether you have something to give, a need to share, or time to lend, there’s a place for you here.</p>
+      </div>
+
+      <nav class="role-tabs" aria-label="Choose your role">
+        <button data-tab="donor" class="on">I’m a donor</button>
+        <button data-tab="shelter">I’m a shelter</button>
+        <button data-tab="volunteer">I’m a volunteer</button>
+        <button data-tab="admin">Admin</button>
+      </nav>
+
+      <p id="message" role="status" hidden></p>
+
+      <div class="workspace">
+        <div class="workflow-main">
+          <section id="donor">
+            <h2>Donate blankets and clothes</h2>
+            <p class="form-intro">Share a few details so your donation can find its way to someone nearby.</p>
+            <form id="donation-form">
+              <label>Your name <input name="donor" required maxlength="80" autocomplete="name"></label>
+              <label>Phone <input name="phone" type="tel" required maxlength="15" autocomplete="tel"></label>
+              <label>Item <select name="item" class="items"></select></label>
+              <label>How many <input name="quantity" type="number" min="1" max="500" required></label>
+              <label>City <input name="city" required maxlength="40" autocomplete="address-level2"></label>
+              <label class="full-field">Pickup address <textarea name="address" required maxlength="200" rows="3" autocomplete="street-address"></textarea></label>
+              <button class="button button-plum full-field">Register donation <span aria-hidden="true">→</span></button>
+            </form>
+          </section>
+
+          <section id="shelter" hidden>
+            <h2>Request items</h2>
+            <p class="form-intro">Tell the community what your shelter needs. Requests are prioritized by urgency.</p>
+            <form id="request-form">
+              <label>Shelter name <input name="shelter" required maxlength="80"></label>
+              <label>Phone <input name="phone" type="tel" required maxlength="15"></label>
+              <label>Item <select name="item" class="items"></select></label>
+              <label>How many <input name="quantity" type="number" min="1" max="500" required></label>
+              <label>City <input name="city" required maxlength="40"></label>
+              <label class="full-field">Delivery address <textarea name="address" required maxlength="200" rows="3"></textarea></label>
+              <button class="button button-plum full-field">Send request <span aria-hidden="true">→</span></button>
+            </form>
+            <h2>Open requests, most urgent first</h2>
+            <div id="open-requests"></div>
+          </section>
+
+          <section id="volunteer" hidden>
+            <h2>My deliveries</h2>
+            <div id="my-deliveries"></div>
+            <h2>Ready to pick up</h2>
+            <label class="volunteer-name">Your name <input id="volunteer-name" maxlength="80"></label>
+            <div id="matches"></div>
+          </section>
+
+          <section id="admin" hidden>
+            <h2>All donations and requests</h2>
+            <form id="admin-form">
+              <label>Admin key <input id="admin-key" type="password" required></label>
+              <button class="button button-plum">Show dashboard</button>
+            </form>
+            <div id="dashboard"></div>
+          </section>
+        </div>
+        <aside class="side-note">
+          <span class="side-icon" aria-hidden="true">✳</span>
+          <p class="section-kicker">A COMMUNITY, CLOSER</p>
+          <h3>Small kindness travels far.</h3>
+          <p>Your contribution stays local, helping neighbors stay warm when it matters most.</p>
+          <div class="side-rule"></div>
+          <p class="side-footnote">Made with care, for our community.</p>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-top">
+      <div class="footer-about">
+        <a class="brand footer-brand" href="#home">
+          <span class="brand-mark" aria-hidden="true">MW</span>
+          <span>Mission<span>Warmth</span></span>
+        </a>
+        <p>Bringing neighbors together to make cold nights warmer—one thoughtful act at a time.</p>
+      </div>
+      <form class="newsletter" id="newsletter-form">
+        <div>
+          <h2>A little warmth in your inbox.</h2>
+          <p>Get community updates and ways to help.</p>
+        </div>
+        <label class="newsletter-field">
+          <span class="visually-hidden">Email address</span>
+          <input type="email" name="email" placeholder="Your email address" required>
+          <button type="submit">Keep me posted <span aria-hidden="true">→</span></button>
+        </label>
+        <p class="newsletter-status" id="newsletter-status" role="status" hidden></p>
+      </form>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span id="year"></span> MissionWarmth. Neighbors helping neighbors.</span>
+      <div><a href="#mission">Our mission</a><a href="#how-it-works">How it works</a><a href="#get-involved">Get involved</a></div>
+    </div>
+  </footer>
+
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
